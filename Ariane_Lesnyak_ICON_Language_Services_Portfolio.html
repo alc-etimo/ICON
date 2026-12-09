@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#004750">
+<meta name="description" content="Ariane Lesnyak — Translation and localization operations, medical and scientific translation, terminology governance, project coordination support and linguistic quality assurance.">
+<meta name="keywords" content="Translation Project Coordination, Language Services, Medical Translation, Scientific Translation, Clinical Content, Life Sciences, Localization, Project Operations, CAT Tools, SDL Trados Studio, Memsource, memoQ, Wordfast, Linguistic QA, Terminology Management, Quality Assurance, Process Improvement, Brazilian Portuguese">
+<meta name="author" content="Ariane Lesnyak">
+<title>Ariane Lesnyak | Language Services &amp; Project Operations Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600;650;700;750;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#128474;
+  --deep:#004750;
+  --deep-2:#003940;
+  --mint:#E8F4F1;
+  --mint-2:#D8ECE7;
+  --aqua:#60C3D6;
+  --lime:#94D60A;
+  --acid:#CEDB00;
+  --pink:#F04E98;
+  --ink:#242828;
+  --muted:#687574;
+  --line:#DCE7E4;
+  --paper:#FFFFFF;
+  --soft:#F5F9F8;
+  --shadow:0 20px 60px rgba(0,71,80,.10);
+  --radius:22px;
+  --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+button,a{font:inherit}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--aqua);outline-offset:4px}
+::selection{background:var(--mint-2);color:var(--deep)}
+.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--teal);font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow:before{content:"";width:24px;height:2px;background:var(--lime);display:inline-block}
+.section-kicker{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--teal)}
+.section-heading{font-size:clamp(2rem,4vw,3.35rem);line-height:1.08;letter-spacing:-.055em;font-weight:750;color:var(--deep);max-width:760px}
+.section-intro{color:var(--muted);max-width:700px;font-size:1rem;line-height:1.75}
+.site-header{height:78px;position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(220,231,228,.85)}
+.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.03em;color:var(--deep);white-space:nowrap}
+.brand-mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--deep);color:white;font-size:.75rem;letter-spacing:-.04em;box-shadow:inset -7px 0 0 rgba(18,132,116,.9)}
+.brand small{display:block;color:var(--muted);font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;font-weight:650;margin-top:1px}
+.nav-links{display:flex;align-items:center;gap:25px;font-size:.78rem;color:#52615F;font-weight:650}
+.nav-links a{transition:color .2s ease}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta{background:var(--deep);color:#fff;padding:10px 16px;border-radius:999px;font-size:.76rem;font-weight:750;transition:background .2s,transform .2s}
+.nav-cta:hover{background:var(--teal);transform:translateY(-1px)}
+.menu-toggle{display:none;width:42px;height:42px;border:1px solid var(--line);background:white;border-radius:50%;color:var(--deep)}
+.hero{position:relative;overflow:hidden;padding:86px 0 58px;background:linear-gradient(180deg,#fff 0%,#F8FBFA 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.7rem,5.3vw,5.1rem);line-height:.99;letter-spacing:-.075em;color:var(--deep);font-weight:800;max-width:700px;margin:22px 0 22px}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero-copy{max-width:630px;color:#5C6D6A;font-size:1.04rem;line-height:1.8}
+.hero-subline{margin-top:14px;font-size:.86rem;color:var(--muted);font-weight:550}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:999px;font-size:.82rem;font-weight:750;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--teal);color:white;border:1px solid var(--teal)}
+.btn-primary:hover{background:var(--deep);border-color:var(--deep)}
+.btn-secondary{background:white;color:var(--deep);border:1px solid #C8D9D5}
+.btn-secondary:hover{border-color:var(--teal);background:var(--mint)}
+.btn svg{width:15px;height:15px}
+.hero-visual{position:relative;min-height:390px;border-radius:30px;background:radial-gradient(circle at 82% 14%,rgba(96,195,214,.18),transparent 31%),linear-gradient(145deg,var(--teal),var(--deep) 72%);overflow:hidden;padding:30px;color:white;box-shadow:0 28px 75px rgba(0,71,80,.18)}
+.hero-visual:before,.hero-visual:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;pointer-events:none}
+.hero-visual:before{width:390px;height:390px;right:-155px;top:-170px}
+.hero-visual:after{width:270px;height:270px;right:-96px;top:-110px}
+.visual-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.visual-label{font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:rgba(255,255,255,.72)}
+.visual-index{font-size:.7rem;font-weight:700;color:var(--lime);letter-spacing:.12em}
+.path-graphic{position:absolute;inset:68px 24px 22px 24px;width:calc(100% - 48px);height:calc(100% - 90px)}
+.path-graphic .route{fill:none;stroke:rgba(255,255,255,.68);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:2 11;animation:dash 22s linear infinite}
+.path-graphic .orbit{fill:none;stroke:rgba(255,255,255,.18);stroke-width:1}
+.path-graphic .node{fill:#fff;stroke:var(--aqua);stroke-width:5}
+.path-graphic .node-lime{fill:var(--lime);stroke:#fff;stroke-width:3}
+.path-graphic .node-pink{fill:var(--pink);stroke:#fff;stroke-width:3}
+.path-graphic .moving-dot{fill:var(--acid);filter:drop-shadow(0 0 7px rgba(206,219,0,.9))}
+@keyframes dash{to{stroke-dashoffset:-260}}
+@keyframes pulse{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.17)}}
+.visual-step{position:absolute;z-index:3;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(12px);border-radius:14px;padding:10px 13px;min-width:126px}
+.visual-step strong{display:block;font-size:.77rem;color:white}
+.visual-step span{font-size:.62rem;color:rgba(255,255,255,.67)}
+.vs1{left:7%;top:27%}.vs2{right:6%;top:36%}.vs3{left:15%;bottom:19%}.vs4{right:10%;bottom:9%}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}
+.stat-card{padding:17px 19px;border:1px solid var(--line);background:white;border-radius:16px;box-shadow:0 8px 28px rgba(0,71,80,.035)}
+.stat-number{font-size:1.6rem;line-height:1.1;font-weight:800;letter-spacing:-.06em;color:var(--deep)}
+.stat-label{font-size:.67rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:750;margin-top:7px;line-height:1.4}
+.section{padding:92px 0}
+.section-alt{background:var(--soft)}
+.intro-row{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:40px}
+.intro-row .section-intro{max-width:420px}
+.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.method-card{border:1px solid var(--line);border-radius:18px;background:white;padding:22px;min-height:180px;position:relative;overflow:hidden}
+.method-num{font-size:.68rem;color:var(--teal);font-weight:800;letter-spacing:.14em}
+.method-icon{width:43px;height:43px;margin:18px 0 13px;border-radius:14px;display:grid;place-items:center;background:var(--mint);color:var(--teal)}
+.method-icon svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.method-card h3{font-size:.98rem;color:var(--deep);margin-bottom:5px}
+.method-card p{font-size:.79rem;color:var(--muted);line-height:1.6}
+.case-section{padding:90px 0;border-top:1px solid var(--line)}
+.case-section:nth-of-type(even){background:#FBFDFC}
+.case-layout{display:grid;grid-template-columns:.86fr 1.14fr;gap:48px;align-items:center}
+.case-layout.reverse{grid-template-columns:1.14fr .86fr}
+.case-layout.reverse .case-copy{order:2}
+.case-layout.reverse .case-demo{order:1}
+.case-number{font-size:.7rem;letter-spacing:.17em;text-transform:uppercase;font-weight:800;color:var(--teal);display:flex;align-items:center;gap:10px}
+.case-number:after{content:"";width:34px;height:1px;background:var(--lime)}
+.case-copy h2{font-size:clamp(1.8rem,3.3vw,2.8rem);line-height:1.08;letter-spacing:-.06em;color:var(--deep);margin:17px 0 13px}
+.case-copy .case-lead{font-size:.98rem;line-height:1.75;color:#566764;margin-bottom:18px}
+.case-tags{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 22px}
+.tag{font-size:.65rem;font-weight:750;color:var(--deep);background:var(--mint);border:1px solid #D2E5DF;padding:6px 9px;border-radius:999px}
+.case-facts{list-style:none;display:grid;gap:10px;margin-top:18px}
+.case-facts li{position:relative;padding-left:22px;font-size:.84rem;line-height:1.6;color:#465451}
+.case-facts li:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);position:absolute;left:2px;top:.62em;box-shadow:0 0 0 4px rgba(148,214,10,.12)}
+.case-metric{display:inline-flex;align-items:baseline;gap:7px;margin-top:18px;padding:10px 14px;border-left:3px solid var(--lime);background:#F3F8E8;color:var(--deep);font-size:.8rem;font-weight:650}
+.case-metric strong{font-size:1.35rem;letter-spacing:-.05em}
+.case-demo{background:white;border:1px solid var(--line);border-radius:23px;box-shadow:var(--shadow);padding:23px;min-height:340px;position:relative;overflow:hidden}
+.demo-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+.demo-eyebrow{font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:800}
+.demo-status{display:inline-flex;align-items:center;gap:7px;border-radius:999px;background:var(--mint);padding:6px 9px;color:var(--teal);font-size:.61rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.demo-status:before{content:"";height:6px;width:6px;border-radius:50%;background:var(--lime)}
+.demo-title{font-size:1.15rem;font-weight:750;color:var(--deep);letter-spacing:-.03em}
+.demo-caption{font-size:.73rem;color:var(--muted);line-height:1.5;margin-top:4px}
+.illustrative{font-size:.59rem;color:#82918E;text-transform:uppercase;letter-spacing:.1em;font-weight:750}
+/* Case 01: glossary */
+.term-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:14px}
+.term-list{display:grid;gap:8px;align-content:start}
+.term-select{border:1px solid var(--line);border-radius:12px;background:white;padding:12px;text-align:left;transition:.2s}
+.term-select strong{display:block;color:var(--deep);font-size:.78rem}
+.term-select span{display:block;color:var(--muted);font-size:.66rem;margin-top:3px}
+.term-select[aria-pressed="true"]{background:var(--mint);border-color:var(--teal);box-shadow:inset 3px 0 0 var(--teal)}
+.term-detail{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:19px;min-height:205px}
+.term-overline{font-size:.61rem;letter-spacing:.13em;color:var(--teal);font-weight:800;text-transform:uppercase}
+.term-detail h4{font-size:1.35rem;color:var(--deep);margin:7px 0 2px;letter-spacing:-.04em}
+.term-translation{font-size:1rem;color:var(--teal);font-weight:700}
+.term-detail p{font-size:.77rem;color:var(--muted);margin-top:13px;line-height:1.65}
+.term-detail .term-note{font-size:.66rem;color:#87938F;border-top:1px solid var(--line);padding-top:12px;margin-top:15px}
+/* Case 02: migration pipeline */
+.pipeline{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;position:relative;margin:28px 0 22px}
+.pipeline:before{content:"";position:absolute;height:2px;left:8%;right:8%;top:20px;background:repeating-linear-gradient(90deg,var(--aqua) 0 5px,transparent 5px 11px);z-index:0}
+.pipeline-step{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;border:0;background:transparent;color:var(--muted);padding:0 3px}
+.pipeline-dot{height:40px;width:40px;border-radius:50%;border:2px solid #C9DEDA;background:white;display:grid;place-items:center;color:var(--teal);font-size:.68rem;font-weight:800;transition:.2s}
+.pipeline-step[aria-pressed="true"] .pipeline-dot{background:var(--deep);border-color:var(--deep);color:white;box-shadow:0 0 0 6px rgba(18,132,116,.12)}
+.pipeline-step strong{font-size:.65rem;line-height:1.25;font-weight:750}
+.pipeline-detail{background:var(--soft);border-radius:14px;border:1px solid var(--line);padding:17px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.pipeline-detail h4{font-size:.95rem;color:var(--deep)}
+.pipeline-detail p{font-size:.75rem;color:var(--muted);margin-top:5px;max-width:440px}
+.pipeline-code{font-size:.6rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);background:var(--mint);padding:8px 10px;border-radius:9px;white-space:nowrap}
+/* Case 03: terminology graph */
+.graph-wrap{display:grid;grid-template-columns:1fr .82fr;gap:14px;align-items:center}
+.term-graph{width:100%;max-height:255px}
+.term-graph .edge{stroke:#A8C8C0;stroke-width:2;stroke-dasharray:4 6;fill:none}
+.term-graph .g-node{cursor:pointer;outline:none}
+.term-graph .g-node circle{fill:#fff;stroke:#8CBEB3;stroke-width:2.5;transition:.2s}
+.term-graph .g-node text{font-family:Inter,Arial,sans-serif;fill:var(--deep);font-size:10px;font-weight:700;text-anchor:middle;pointer-events:none}
+.term-graph .g-node.active circle{fill:var(--deep);stroke:var(--lime);stroke-width:4}
+.term-graph .g-node.active text{fill:#fff}
+.term-graph .g-node:focus-visible circle{stroke:var(--pink);stroke-width:4}
+.graph-detail{background:var(--soft);border:1px solid var(--line);border-radius:15px;padding:17px;min-height:170px}
+.graph-detail .rel{font-size:.61rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);font-weight:800}
+.graph-detail h4{font-size:1rem;color:var(--deep);margin:9px 0}
+.graph-detail p{font-size:.75rem;color:var(--muted);line-height:1.6}
+.impact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.impact{padding:12px;background:var(--soft);border-radius:12px;text-align:center}
+.impact strong{display:block;font-size:1.22rem;color:var(--deep);letter-spacing:-.05em}
+.impact span{display:block;font-size:.58rem;color:var(--muted);font-weight:750;text-transform:uppercase;letter-spacing:.07em;margin-top:4px}
+/* Case 04: quality taxonomy */
+.taxonomy-layout{display:grid;grid-template-columns:1fr .9fr;gap:14px}
+.taxonomy-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+.taxonomy-chip{aspect-ratio:1/1;border:1px solid #D5E5E1;background:#F8FBFA;border-radius:10px;color:var(--deep);font-size:.63rem;font-weight:800;display:grid;place-items:center;transition:.18s;position:relative}
+.taxonomy-chip span{font-size:.48rem;display:block;color:var(--muted);font-weight:650;margin-top:-4px}
+.taxonomy-chip[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:white;transform:translateY(-2px);box-shadow:0 8px 17px rgba(0,71,80,.17)}
+.taxonomy-chip[aria-pressed="true"] span{color:rgba(255,255,255,.7)}
+.taxonomy-detail{border:1px solid var(--line);background:var(--soft);border-radius:15px;padding:17px;min-height:210px}
+.taxonomy-detail .severity{display:inline-flex;padding:5px 8px;border-radius:999px;background:#EFF6D8;color:#526C13;font-size:.58rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.taxonomy-detail h4{font-size:1rem;color:var(--deep);margin:10px 0 6px}
+.taxonomy-detail p{font-size:.73rem;color:var(--muted);line-height:1.6}
+.feedback-loop{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:17px}
+.feedback-loop span{font-size:.57rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--deep);background:var(--mint);padding:7px 9px;border-radius:8px}
+.feedback-loop b{color:#9ABCB4;font-size:.7rem}
+/* Case 05: subtitle QA */
+.subtitle-demo{border:1px solid #D8E4E1;border-radius:15px;overflow:hidden;background:#F9FBFA}
+.subtitle-toolbar{display:flex;justify-content:space-between;align-items:center;background:var(--deep);color:white;padding:10px 13px;font-size:.64rem;font-weight:750;letter-spacing:.06em}
+.subtitle-toolbar span:last-child{color:var(--lime)}
+.subtitle-player{height:130px;background:linear-gradient(135deg,#173B3C,#1C5653);display:grid;place-items:center;position:relative;overflow:hidden}
+.subtitle-scene{position:absolute;inset:0;opacity:.18;background:radial-gradient(ellipse at 18% 24%,#C5E7E0 0 4%,transparent 4.5%),radial-gradient(ellipse at 80% 74%,#60C3D6 0 12%,transparent 12.5%),linear-gradient(115deg,transparent 44%,rgba(255,255,255,.35) 45% 46%,transparent 47%)}
+.video-sub{position:relative;z-index:1;max-width:82%;text-align:center;color:white;background:rgba(0,0,0,.7);padding:8px 13px;border-radius:5px;font-size:.79rem;font-weight:600;line-height:1.4}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:12px 12px 8px}
+.timeline-segment{height:13px;border:0;border-radius:4px;background:#B8D8D0;transition:.2s}
+.timeline-segment[aria-pressed="true"]{background:var(--lime);box-shadow:0 0 0 3px rgba(148,214,10,.18)}
+.segment-meta{display:flex;justify-content:space-between;gap:12px;padding:0 13px 11px;color:var(--muted);font-size:.58rem;font-weight:700}
+.subtitle-info{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:0 12px 12px}
+.subtitle-field{background:white;border:1px solid var(--line);border-radius:10px;padding:10px}
+.subtitle-field label{display:block;font-size:.56rem;color:var(--teal);font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:5px}
+.subtitle-field p{font-size:.7rem;line-height:1.5;color:var(--ink)}
+.subtitle-metrics{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:white}
+.subtitle-metrics span{font-size:.62rem;color:var(--muted)}
+.subtitle-metrics strong{color:var(--deep);font-size:.75rem}
+/* contributor development */
+.team-band{background:linear-gradient(125deg,var(--deep),#0C716C);color:white;padding:70px 0;position:relative;overflow:hidden}
+.team-band:before{content:"";position:absolute;width:450px;height:450px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-120px;top:-260px}
+.team-band:after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-45px;top:-180px}
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;position:relative;z-index:1}
+.team-band .eyebrow{color:#BDE7D8}.team-band .eyebrow:before{background:var(--lime)}
+.team-band h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.08;letter-spacing:-.06em;margin:18px 0;color:#fff}
+.team-band p{color:rgba(255,255,255,.76);max-width:570px;font-size:.92rem;line-height:1.75}
+.team-metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.team-metric{border:1px solid rgba(255,255,255,.19);background:rgba(255,255,255,.08);border-radius:17px;padding:20px;backdrop-filter:blur(8px)}
+.team-metric strong{display:block;color:var(--lime);font-size:2rem;line-height:1.1;letter-spacing:-.07em}
+.team-metric span{display:block;color:rgba(255,255,255,.8);font-size:.68rem;line-height:1.45;margin-top:8px}
+/* tools */
+.tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.tool-card{border:1px solid var(--line);border-radius:18px;padding:22px;background:white}
+.tool-card h3{font-size:.95rem;color:var(--deep);margin-bottom:12px}
+.tool-pills{display:flex;gap:7px;flex-wrap:wrap}
+.tool-pills span{font-size:.68rem;font-weight:650;color:#52625F;background:var(--soft);border:1px solid var(--line);padding:7px 10px;border-radius:999px}
+.languages-line{margin-top:20px;border-top:1px solid var(--line);padding-top:19px;color:var(--muted);font-size:.78rem}
+.languages-line strong{color:var(--deep)}
+/* approach + footer */
+.approach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.approach-step{padding:18px;border-left:2px solid var(--lime);background:white;border-radius:0 14px 14px 0}
+.approach-step small{font-size:.62rem;color:var(--teal);font-weight:800;letter-spacing:.12em}
+.approach-step h3{font-size:.91rem;color:var(--deep);margin:8px 0}
+.approach-step p{font-size:.73rem;color:var(--muted);line-height:1.55}
+.footer{padding:62px 0 28px;background:#F3F8F6;border-top:1px solid var(--line)}
+.footer-card{border-radius:26px;background:white;border:1px solid var(--line);padding:36px;display:flex;justify-content:space-between;align-items:center;gap:30px;box-shadow:var(--shadow)}
+.footer-card h2{font-size:clamp(1.7rem,3vw,2.5rem);letter-spacing:-.06em;line-height:1.1;color:var(--deep);max-width:570px}
+.footer-card p{color:var(--muted);font-size:.85rem;margin-top:10px}
+.footer-actions{display:flex;gap:10px;flex-wrap:wrap}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:23px;color:#82908D;font-size:.65rem}
+.footer-bottom strong{color:var(--deep)}
+.disclaimer{font-size:.62rem;color:#8A9693;max-width:720px;line-height:1.5;margin-top:12px}
+.reveal{opacity:1;transform:none}
+.js-enabled .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+.js-enabled .reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:980px){
+ .hero-grid,.case-layout,.case-layout.reverse{grid-template-columns:1fr;gap:32px}
+ .case-layout.reverse .case-copy,.case-layout.reverse .case-demo{order:initial}
+ .hero-visual{min-height:360px}
+ .intro-row{display:block}.intro-row .section-intro{margin-top:16px}
+ .method-grid,.approach-grid{grid-template-columns:repeat(2,1fr)}
+ .team-grid{grid-template-columns:1fr;gap:28px}
+}
+@media(max-width:760px){
+ .wrap{width:min(var(--max),calc(100% - 32px))}
+ .site-header{height:68px}.menu-toggle{display:grid;place-items:center}
+ .nav-links{display:none;position:absolute;left:16px;right:16px;top:75px;background:white;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:14px}
+ .nav-links.open{display:flex}.nav-cta{text-align:center}
+ .hero{padding:58px 0 38px}.hero-grid{gap:30px}.hero-visual{min-height:330px;padding:22px}.hero-stats{grid-template-columns:repeat(2,1fr);gap:9px}
+ .section,.case-section{padding:64px 0}
+ .method-grid,.approach-grid,.tool-grid{grid-template-columns:1fr 1fr}
+ .case-demo{padding:16px;min-height:0}
+ .term-layout,.taxonomy-layout,.graph-wrap{grid-template-columns:1fr}
+ .term-detail{min-height:0}.graph-detail{min-height:0}
+ .pipeline{gap:3px}.pipeline-step strong{font-size:.56rem}.pipeline-dot{width:34px;height:34px}.pipeline:before{top:17px}
+ .taxonomy-grid{grid-template-columns:repeat(6,1fr)}.taxonomy-chip{border-radius:7px}
+ .footer-card{display:block;padding:25px}.footer-actions{margin-top:20px}
+ .footer-bottom{display:block}.footer-bottom span{display:block;margin-top:8px}
+}
+@media(max-width:480px){
+ .hero h1{font-size:2.75rem}.hero-copy{font-size:.94rem}.hero-visual{min-height:310px}
+ .visual-step{min-width:105px;padding:8px 10px}.visual-step strong{font-size:.67rem}.vs1{left:4%;top:26%}.vs2{right:3%;top:39%}.vs3{left:7%;bottom:17%}.vs4{right:4%;bottom:8%}
+ .method-grid,.approach-grid,.tool-grid{grid-template-columns:1fr}
+ .impact-row{grid-template-columns:1fr 1fr 1fr}.impact strong{font-size:1.02rem}.impact span{font-size:.5rem}
+ .taxonomy-grid{gap:5px}.taxonomy-chip{font-size:.54rem}.taxonomy-chip span{font-size:.4rem}
+ .subtitle-info{grid-template-columns:1fr}.team-metrics{gap:8px}.team-metric{padding:14px}.team-metric strong{font-size:1.7rem}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+ .path-graphic .moving-dot{display:none}
+ .reveal,.js-enabled .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Ariane Lesnyak, back to top">
+      <span class="brand-mark">AL</span>
+      <span>Ariane Lesnyak<small>Associate Project Manager – Language Services Portfolio</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links" id="mainNav" aria-label="Main navigation">
+      <a href="#approach">Approach</a>
+      <a href="#cases">Case studies</a>
+      <a href="#team">Team enablement</a>
+      <a href="#tools">Tools</a>
+      <a class="nav-cta" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">Translation · Life Sciences · Project Operations</div>
+        <h1>Turning language expertise into <em>dependable delivery.</em></h1>
+        <p class="hero-copy">Translation and localization professional with approximately 15 years of experience across medical and scientific content, audiovisual localization, enterprise content operations and linguistic quality assurance.</p>
+        <p class="hero-subline">Connecting terminology, people, technology and quality across the project lifecycle.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">Explore case studies <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-secondary" href="./Ariane_Lesnyak_CV_ICON_Associate_Project_Manager.html" target="_blank" rel="noopener">View CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3h7v7M10 14 21 3M19 13v7H4V5h7"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Illustration of a translation project workflow">
+        <div class="visual-top"><span class="visual-label">From source to delivery</span><span class="visual-index">01 / 04</span></div>
+        <svg class="path-graphic" viewBox="0 0 520 340" role="img" aria-label="A dotted path connects requirements, coordination, quality and delivery">
+          <circle class="orbit" cx="275" cy="165" r="138"/>
+          <path class="route" d="M76 112 C128 32 211 46 244 110 S342 222 416 146 S385 46 312 73 S170 289 92 244 S85 143 76 112"/>
+          <circle class="node" cx="76" cy="112" r="10"/><circle class="node-lime" cx="244" cy="110" r="10"/><circle class="node" cx="416" cy="146" r="10"/><circle class="node-pink" cx="92" cy="244" r="9"/>
+          <circle class="moving-dot" r="6"><animateMotion dur="12s" repeatCount="indefinite" path="M76 112 C128 32 211 46 244 110 S342 222 416 146 S385 46 312 73 S170 289 92 244 S85 143 76 112"/></circle>
+          <circle cx="275" cy="165" r="56" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.32)"/>
+          <circle cx="275" cy="165" r="37" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.30)"/>
+          <path d="M258 165h34M275 148v34" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="275" cy="165" r="7" fill="#94D60A"/>
+        </svg>
+        <div class="visual-step vs1"><strong>Requirements</strong><span>Scope &amp; references</span></div>
+        <div class="visual-step vs2"><strong>Coordination</strong><span>People &amp; milestones</span></div>
+        <div class="visual-step vs3"><strong>Quality</strong><span>Review &amp; evidence</span></div>
+        <div class="visual-step vs4"><strong>Delivery</strong><span>Consistency &amp; closeout</span></div>
+      </div>
+    </div>
+    <div class="hero-stats reveal" aria-label="Selected professional experience metrics">
+      <div class="stat-card"><div class="stat-number">~15</div><div class="stat-label">Years in language services</div></div>
+      <div class="stat-card"><div class="stat-number">2,700+</div><div class="stat-label">Controlled-vocabulary terms</div></div>
+      <div class="stat-card"><div class="stat-number">20+</div><div class="stat-label">Linguists trained / mentored</div></div>
+      <div class="stat-card"><div class="stat-number">18</div><div class="stat-label">Adopted QA error categories</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="approach">
+  <div class="wrap">
+    <div class="intro-row reveal">
+      <div><div class="section-kicker">How I contribute</div><h2 class="section-heading" style="margin-top:14px">A language-first approach to project operations.</h2></div>
+      <p class="section-intro">My experience spans hands-on translation, quality control and operational initiatives. These capabilities support reliable handoffs, clear documentation and consistent delivery across language workflows.</p>
+    </div>
+    <div class="method-grid">
+      <article class="method-card reveal"><div class="method-num">01 / DEFINE</div><div class="method-icon"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg></div><h3>Clarify requirements</h3><p>Interpret instructions, source materials, terminology resources, language requirements and expected deliverables.</p></article>
+      <article class="method-card reveal"><div class="method-num">02 / ALIGN</div><div class="method-icon"><svg viewBox="0 0 24 24"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="12" cy="17" r="3"/><path d="m9 9 2 5m4-5-2 5"/></svg></div><h3>Coordinate workflows</h3><p>Keep people, files, reference assets, milestones and open questions connected throughout the process.</p></article>
+      <article class="method-card reveal"><div class="method-num">03 / CONTROL</div><div class="method-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/><path d="m15 15 2 2 4-5"/></svg></div><h3>Monitor quality</h3><p>Use clear criteria, terminology, evidence-based review and documented issue resolution to support quality.</p></article>
+      <article class="method-card reveal"><div class="method-num">04 / IMPROVE</div><div class="method-icon"><svg viewBox="0 0 24 24"><path d="M4 17 9 12l3 3 8-9"/><path d="M14 6h6v6"/></svg></div><h3>Improve processes</h3><p>Identify recurring issues, clarify guidance and turn operational insights into practical improvements.</p></article>
+    </div>
+  </div>
+</section>
+
+<div id="cases">
+<section class="case-section" id="case-medical">
+  <div class="wrap case-layout">
+    <div class="case-copy reveal">
+      <div class="case-number">Case study 01 · Tikinet</div>
+      <h2>Medical &amp; scientific translation</h2>
+      <p class="case-lead">Two years working with specialised medical and dental content, including clinical dentistry texts, general medical material, academic journal articles and research studies.</p>
+      <div class="case-tags"><span class="tag">Life Sciences</span><span class="tag">Medical terminology</span><span class="tag">Scientific editing</span><span class="tag">Glossary research</span></div>
+      <ul class="case-facts">
+        <li>Translated medical and dental texts into Brazilian Portuguese, using specialised glossaries and technical references to support terminology accuracy and consistency.</li>
+        <li>Worked with medical articles published in academic journals and research-related materials, balancing technical precision with readability.</li>
+        <li>Edited the official magazine of a Regional Council of Medicine (CRM), contributing to editorial consistency and linguistic quality.</li>
+      </ul>
+      <div class="case-metric"><strong>2 years</strong><span>of medical, dental and scientific translation experience</span></div>
+    </div>
+    <div class="case-demo reveal">
+      <div class="demo-head"><div><div class="demo-eyebrow">Interactive example · terminology</div><div class="demo-title">A term in context</div><div class="demo-caption">Select an entry to inspect a sample glossary record.</div></div><span class="demo-status">Glossary view</span></div>
+      <div class="term-layout">
+        <div class="term-list" role="group" aria-label="Illustrative medical glossary terms">
+          <button class="term-select" data-term="adverse" aria-pressed="true"><strong>Adverse event</strong><span>Medical safety terminology</span></button>
+          <button class="term-select" data-term="consent" aria-pressed="false"><strong>Informed consent</strong><span>Participant-facing documentation</span></button>
+          <button class="term-select" data-term="trial" aria-pressed="false"><strong>Clinical trial</strong><span>Research terminology</span></button>
+        </div>
+        <div class="term-detail" aria-live="polite">
+          <div class="term-overline">Source term</div><h4 id="termSource">Adverse event</h4><div class="term-translation" id="termTarget">Evento adverso</div>
+          <p id="termDefinition">An undesirable medical occurrence in a participant or patient. The equivalent must be selected in context and used consistently throughout the material.</p>
+          <div class="term-note">Illustrative public example only — not an extract from a client glossary or confidential project.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="case-section" id="case-migration">
+  <div class="wrap case-layout reverse">
+    <div class="case-copy reveal">
+      <div class="case-number">Case study 02 · TeamWorker</div>
+      <h2>Enterprise knowledge migration</h2>
+      <p class="case-lead">Supported a multi-year Salesforce Knowledge migration involving more than 15,000 content assets, with a focus on preparation, organisation, taxonomy alignment and data integrity.</p>
+      <div class="case-tags"><span class="tag">Content operations</span><span class="tag">Salesforce Knowledge</span><span class="tag">Data validation</span><span class="tag">Documentation</span></div>
+      <ul class="case-facts">
+        <li>Helped clean and organise source content, identify duplicate assets and align content with the target taxonomy.</li>
+        <li>Prepared structured CSV materials and supported import activities, with attention to field consistency and asset integrity.</li>
+        <li>Worked with access controls, project documentation and distributed stakeholders across the migration initiative.</li>
+      </ul>
+      <div class="case-metric"><strong>15,000+</strong><span>knowledge assets involved in the migration</span></div>
+    </div>
+    <div class="case-demo reveal">
+      <div class="demo-head"><div><div class="demo-eyebrow">Interactive workflow · content operations</div><div class="demo-title">Migration pipeline</div><div class="demo-caption">Select a stage to see the type of control applied.</div></div><span class="demo-status">5 stages</span></div>
+      <div class="pipeline" role="group" aria-label="Migration workflow stages">
+        <button class="pipeline-step" data-stage="0" aria-pressed="true"><span class="pipeline-dot">01</span><strong>Inventory</strong></button>
+        <button class="pipeline-step" data-stage="1" aria-pressed="false"><span class="pipeline-dot">02</span><strong>Content audit</strong></button>
+        <button class="pipeline-step" data-stage="2" aria-pressed="false"><span class="pipeline-dot">03</span><strong>Taxonomy</strong></button>
+        <button class="pipeline-step" data-stage="3" aria-pressed="false"><span class="pipeline-dot">04</span><strong>Import prep</strong></button>
+        <button class="pipeline-step" data-stage="4" aria-pressed="false"><span class="pipeline-dot">05</span><strong>Validation</strong></button>
+      </div>
+      <div class="pipeline-detail" aria-live="polite"><div><h4 id="pipelineTitle">Inventory &amp; scope</h4><p id="pipelineText">Review the available knowledge assets, source structures and required fields before preparing the migration.</p></div><span class="pipeline-code" id="pipelineControl">Scope review</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="case-section" id="case-terminology">
+  <div class="wrap case-layout">
+    <div class="case-copy reveal">
+      <div class="case-number">Case study 03 · TeamWorker</div>
+      <h2>Terminology governance &amp; process improvement</h2>
+      <p class="case-lead">Built and expanded a controlled vocabulary based on patterns found in more than two million monthly customer-service interactions, supporting consistency and better content findability.</p>
+      <div class="case-tags"><span class="tag">Terminology management</span><span class="tag">ISO 25964</span><span class="tag">Semantic relations</span><span class="tag">Operational analytics</span></div>
+      <ul class="case-facts">
+        <li>Expanded the controlled vocabulary from 700 to more than 2,700 terms, with terminology and semantic relationships documented for reuse.</li>
+        <li>Used recurring language patterns and search behaviour to identify terminology gaps and improve knowledge retrieval.</li>
+        <li>Contributed to an operational initiative associated with fewer unsuccessful searches and improved average handling time.</li>
+      </ul>
+      <div class="case-metric"><strong>700 → 2,700+</strong><span>controlled-vocabulary terms</span></div>
+    </div>
+    <div class="case-demo reveal">
+      <div class="demo-head"><div><div class="demo-eyebrow">Interactive model · terminology relations</div><div class="demo-title">A connected vocabulary</div><div class="demo-caption">Select a node to explore its role in a terminology system.</div></div><span class="demo-status">Knowledge graph</span></div>
+      <div class="graph-wrap">
+        <svg class="term-graph" viewBox="0 0 330 260" role="img" aria-label="Illustrative terminology graph with preferred, synonymous, broader and related concepts">
+          <path class="edge" d="M160 121 L68 55 M160 121 L250 55 M160 121 L68 202 M160 121 L250 202"/>
+          <path class="edge" d="M68 55 L250 55 M68 202 L250 202"/>
+          <g class="g-node active" data-node="preferred" tabindex="0" role="button" aria-label="Preferred term" aria-pressed="true"><circle cx="160" cy="121" r="45"/><text x="160" y="117">Preferred</text><text x="160" y="131">term</text></g>
+          <g class="g-node" data-node="synonym" tabindex="0" role="button" aria-label="Synonym" aria-pressed="false"><circle cx="68" cy="55" r="34"/><text x="68" y="59">Synonym</text></g>
+          <g class="g-node" data-node="broader" tabindex="0" role="button" aria-label="Broader term" aria-pressed="false"><circle cx="250" cy="55" r="34"/><text x="250" y="59">Broader</text></g>
+          <g class="g-node" data-node="narrower" tabindex="0" role="button" aria-label="Narrower term" aria-pressed="false"><circle cx="68" cy="202" r="34"/><text x="68" y="206">Narrower</text></g>
+          <g class="g-node" data-node="related" tabindex="0" role="button" aria-label="Related term" aria-pressed="false"><circle cx="250" cy="202" r="34"/><text x="250" y="206">Related</text></g>
+        </svg>
+        <div class="graph-detail" aria-live="polite"><div class="rel" id="graphRel">Preferred concept</div><h4 id="graphTitle">Preferred term</h4><p id="graphText">The selected form used as the main entry in a controlled vocabulary, supporting consistent use across content and channels.</p></div>
+      </div>
+      <div class="impact-row"><div class="impact"><strong>2M+</strong><span>Monthly interactions analysed</span></div><div class="impact"><strong>−67%</strong><span>Zero-result searches</span></div><div class="impact"><strong>−18%</strong><span>Average handling time</span></div></div>
+      <div class="illustrative" style="margin-top:10px">The graph is an illustrative model of terminology relations, not a reproduction of the operational vocabulary.</div>
+    </div>
+  </div>
+</section>
+
+<section class="case-section" id="case-quality">
+  <div class="wrap case-layout reverse">
+    <div class="case-copy reveal">
+      <div class="case-number">Case study 04 · Acclaro</div>
+      <h2>Quality framework &amp; error analysis</h2>
+      <p class="case-lead">Developed an 18-category error taxonomy with severity levels for AI-generated subtitle quality auditing. The framework was adopted by the team to support more consistent issue classification and feedback.</p>
+      <div class="case-tags"><span class="tag">AI output evaluation</span><span class="tag">Error taxonomy</span><span class="tag">Severity assessment</span><span class="tag">Corrective feedback</span></div>
+      <ul class="case-facts">
+        <li>Structured recurring quality issues into a shared classification framework with severity levels.</li>
+        <li>Documented defects with evidence, timecodes, decision rationale and recommended corrective actions.</li>
+        <li>Applied project criteria in MT evaluation and AI subtitle auditing, helping make quality decisions traceable and consistent.</li>
+      </ul>
+      <div class="case-metric"><strong>97% CRR</strong><span>against a 95% target · 20 Sep–20 Oct 2026</span></div>
+    </div>
+    <div class="case-demo reveal">
+      <div class="demo-head"><div><div class="demo-eyebrow">Interactive example · quality taxonomy</div><div class="demo-title">18-category framework</div><div class="demo-caption">Select an example issue type to see how it can be documented.</div></div><span class="demo-status">18 categories</span></div>
+      <div class="taxonomy-layout">
+        <div class="taxonomy-grid" id="taxonomyGrid" role="group" aria-label="Eighteen categories in the quality taxonomy">
+          <button class="taxonomy-chip" data-tax="0" aria-pressed="true">01<span>Omission</span></button>
+          <button class="taxonomy-chip" data-tax="1" aria-pressed="false">02<span>Addition</span></button>
+          <button class="taxonomy-chip" data-tax="2" aria-pressed="false">03<span>Accuracy</span></button>
+          <button class="taxonomy-chip" data-tax="3" aria-pressed="false">04<span>Term</span></button>
+          <button class="taxonomy-chip" data-tax="4" aria-pressed="false">05<span>Timing</span></button>
+          <button class="taxonomy-chip" data-tax="5" aria-pressed="false">06<span>Line break</span></button>
+          <button class="taxonomy-chip" data-tax="6" aria-pressed="false">07<span>Grammar</span></button>
+          <button class="taxonomy-chip" data-tax="7" aria-pressed="false">08<span>In-cue</span></button>
+          <button class="taxonomy-chip" data-tax="8" aria-pressed="false">09<span>Out-cue</span></button>
+          <button class="taxonomy-chip" data-tax="9" aria-pressed="false">10<span>Speakers</span></button>
+          <button class="taxonomy-chip" data-tax="10" aria-pressed="false">11<span>Random</span></button>
+          <button class="taxonomy-chip" data-tax="11" aria-pressed="false">12<span>Spelling</span></button>
+          <button class="taxonomy-chip" data-tax="12" aria-pressed="false">13<span>OST</span></button>
+          <button class="taxonomy-chip" data-tax="13" aria-pressed="false">14<span>Gender</span></button>
+          <button class="taxonomy-chip" data-tax="14" aria-pressed="false">15<span>Formality</span></button>
+          <button class="taxonomy-chip" data-tax="15" aria-pressed="false">16<span>Names</span></button>
+          <button class="taxonomy-chip" data-tax="16" aria-pressed="false">17<span>Sync</span></button>
+          <button class="taxonomy-chip" data-tax="17" aria-pressed="false">18<span>Format</span></button>
+        </div>
+        <div class="taxonomy-detail" aria-live="polite"><span class="severity" id="taxSeverity">Illustrative · medium</span><h4 id="taxTitle">Omission</h4><p id="taxText">Content present in the source is missing or incompletely represented in the target output. A review record would capture the source evidence, timecode, impact and required correction.</p></div>
+      </div>
+      <div class="feedback-loop" aria-label="Quality review flow"><span>Evidence</span><b>→</b><span>Category</span><b>→</b><span>Severity</span><b>→</b><span>Corrective action</span></div>
+      <div class="illustrative" style="margin-top:10px">Examples illustrate how recurring subtitle quality issues can be classified, <br>documented and assessed within a structured review framework.</div>
+    </div>
+  </div>
+</section>
+
+<section class="case-section" id="case-audiovisual">
+  <div class="wrap case-layout">
+    <div class="case-copy reveal">
+      <div class="case-number">Case study 05 · Audiovisual language services</div>
+      <h2>Audiovisual localization &amp; delivery QA</h2>
+      <p class="case-lead">Translation, revision and quality control across audiovisual content, with practical attention to linguistic accuracy, timing, segmentation, readability and technical specifications.</p>
+      <div class="case-tags"><span class="tag">Subtitling</span><span class="tag">SDH post-editing</span><span class="tag">Technical QA</span><span class="tag">Multimedia delivery</span></div>
+      <ul class="case-facts">
+        <li>Handled more than 10,000 minutes of audiovisual translation and QC across selected projects.</li>
+        <li>Reviewed dialogue, on-screen text, terminology, segmentation, timing, readability and formatting against project guidelines.</li>
+        <li>Worked with Subtitle Edit, EZTitles and Ooona; approved by VSI to provide SDH post-editing services.</li>
+      </ul>
+      <div class="case-metric"><strong>10,000+</strong><span>minutes of audiovisual translation and QC</span></div>
+    </div>
+    <div class="case-demo reveal">
+      <div class="demo-head"><div><div class="demo-eyebrow">Interactive example · subtitle review</div><div class="demo-title">Subtitle QA workspace</div><div class="demo-caption">Select a segment to inspect sample source and target content.</div></div><span class="demo-status">Review mode</span></div>
+      <div class="subtitle-demo">
+        <div class="subtitle-toolbar"><span>PROJECT / CLINICAL TRAINING VIDEO</span><span>DEMO ASSET</span></div>
+        <div class="subtitle-player"><div class="subtitle-scene"></div><div class="video-sub" id="videoSubtitle">O estudo inclui uma consulta de acompanhamento.</div></div>
+        <div class="timeline" role="group" aria-label="Subtitle segments">
+          <button class="timeline-segment" data-segment="0" aria-label="Select subtitle segment one" aria-pressed="true"></button>
+          <button class="timeline-segment" data-segment="1" aria-label="Select subtitle segment two" aria-pressed="false"></button>
+          <button class="timeline-segment" data-segment="2" aria-label="Select subtitle segment three" aria-pressed="false"></button>
+        </div>
+        <div class="segment-meta"><span id="segmentTime">00:00:02.400 → 00:00:05.100</span><span id="segmentNumber">SEGMENT 01 / 03</span></div>
+        <div class="subtitle-info">
+          <div class="subtitle-field"><label>Source · EN</label><p id="segmentSource">The study includes a follow-up visit.</p></div>
+          <div class="subtitle-field"><label>Target · PT-BR</label><p id="segmentTarget">O estudo inclui uma consulta de acompanhamento.</p></div>
+        </div>
+        <div class="subtitle-metrics"><span>Illustrative review metrics</span><strong><span id="cpl">48</span> CPL&nbsp; · &nbsp;<span id="cps">18.1</span> CPS</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+
+<section class="team-band" id="team">
+  <div class="wrap team-grid">
+    <div class="reveal"><div class="eyebrow">Team enablement</div><h2>Quality improves when people share a clear standard.</h2><p>Trained and mentored more than 20 linguists through guidance, review, practical examples and actionable feedback. Among the contributors trained, two progressed into editor roles and two others were subsequently hired into permanent positions.</p></div>
+    <div class="team-metrics reveal"><div class="team-metric"><strong>20+</strong><span>Linguists trained and mentored</span></div><div class="team-metric"><strong>2</strong><span>Progressed into editor roles</span></div><div class="team-metric"><strong>2</strong><span>Later hired into permanent positions</span></div><div class="team-metric"><strong>1</strong><span>Shared approach to guidance, calibration and feedback</span></div></div>
+  </div>
+</section>
+
+<section class="section" id="tools">
+  <div class="wrap">
+    <div class="intro-row reveal"><div><div class="section-kicker">Technology &amp; languages</div><h2 class="section-heading" style="margin-top:14px">Tools that support the work.</h2></div><p class="section-intro">A practical toolkit across translation environments, enterprise content operations, audiovisual production and linguistic quality.</p></div>
+    <div class="tool-grid">
+      <article class="tool-card reveal"><h3>CAT tools</h3><div class="tool-pills"><span>SDL Trados Studio</span><span>Memsource</span><span>memoQ</span><span>Wordfast</span></div></article>
+      <article class="tool-card reveal"><h3>Project &amp; collaboration</h3><div class="tool-pills"><span>Salesforce</span><span>Jira</span><span>Microsoft Teams</span><span>Trello</span><span>Miro</span><span>Google Workspace</span></div></article>
+      <article class="tool-card reveal"><h3>Audiovisual &amp; QA</h3><div class="tool-pills"><span>Subtitle Edit</span><span>EZTitles</span><span>Ooona</span><span>Source/target review</span><span>Issue documentation</span></div></article>
+    </div>
+    <p class="languages-line reveal"><strong>Languages:</strong> Brazilian Portuguese (native speaker) · English (C1) · French (B2) · Libras (B2) · Spanish (B1)</p>
+  </div>
+</section>
+
+<section class="section section-alt" id="project-approach">
+  <div class="wrap">
+    <div class="reveal"><div class="section-kicker">Project lifecycle perspective</div><h2 class="section-heading" style="margin-top:14px">A structured view from project initiation to delivery.</h2><p class="section-intro" style="margin-top:15px">A practical framework informed by experience in language production, operational coordination and quality assurance.</p></div>
+    <div class="approach-grid">
+      <article class="approach-step reveal"><small>01 · INITIATE</small><h3>Understand the brief</h3><p>Confirm scope, target languages, deliverables, reference materials, requirements and open questions.</p></article>
+      <article class="approach-step reveal"><small>02 · PLAN</small><h3>Align resources</h3><p>Clarify responsibilities, handoffs, milestones, dependencies and communication channels.</p></article>
+      <article class="approach-step reveal"><small>03 · MONITOR</small><h3>Track progress</h3><p>Follow project status, review stages, incoming issues, changes and risks that require escalation.</p></article>
+      <article class="approach-step reveal"><small>04 · CLOSE</small><h3>Control delivery</h3><p>Check agreed quality requirements, documentation, final assets and lessons for process improvement.</p></article>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="footer-card reveal"><div><h2>Bringing language expertise, quality and operational thinking together.</h2><p>Available to discuss how this experience can support Language Services project delivery.</p></div><div class="footer-actions"><a class="btn btn-primary" href="mailto:ariane.etimo@gmail.com">Email</a><a class="btn btn-secondary" href="https://www.linkedin.com/in/arianelesnyak/" target="_blank" rel="noopener">LinkedIn</a><a class="btn btn-secondary" href="./Ariane_Lesnyak_CV_ICON_Associate_Project_Manager.html" target="_blank" rel="noopener">CV</a></div></div>
+    <div class="footer-bottom"><strong>ARIANE LESNYAK · ASSOCIATE PROJECT MANAGER PORTFOLIO</strong><span>Independent application portfolio · 2026</span></div>
+    <p class="disclaimer">This is an independent portfolio made for the Associate Project Manager role at ICON plc. It is not an official ICON plc website or corporate publication. Interactive demonstrations use illustrative, non-confidential examples and do not reproduce client materials or proprietary glossaries.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js-enabled');
+  const menuToggle=document.getElementById('menuToggle');
+  const mainNav=document.getElementById('mainNav');
+  if(menuToggle&&mainNav){
+    menuToggle.addEventListener('click',()=>{
+      const open=mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded',String(open));
+      menuToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+    });
+    mainNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+      mainNav.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Open navigation');
+    }));
+  }
+  const revealEls=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(entries=>entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('visible');io.unobserve(entry.target);}
+    }),{threshold:.12});
+    revealEls.forEach(el=>io.observe(el));
+  }else{revealEls.forEach(el=>el.classList.add('visible'));}
+
+  const termData={
+    adverse:{source:'Adverse event',target:'Evento adverso',definition:'An undesirable medical occurrence in a participant or patient. The equivalent must be selected in context and used consistently throughout the material.'},
+    consent:{source:'Informed consent',target:'Consentimento informado',definition:'A process through which an individual is informed about relevant aspects of participation and makes a voluntary decision. Context determines the appropriate wording.'},
+    trial:{source:'Clinical trial',target:'Ensaio clínico',definition:'A research study involving human participants and designed to evaluate health-related interventions. Terminology should remain consistent across related documents.'}
+  };
+  document.querySelectorAll('.term-select').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('.term-select').forEach(x=>x.setAttribute('aria-pressed','false'));
+    btn.setAttribute('aria-pressed','true');const d=termData[btn.dataset.term];
+    document.getElementById('termSource').textContent=d.source;document.getElementById('termTarget').textContent=d.target;document.getElementById('termDefinition').textContent=d.definition;
+  }));
+
+  const pipelineData=[
+    ['Inventory & scope','Review available knowledge assets, source structures and required fields before preparing the migration.','Scope review'],
+    ['Content audit','Identify duplicate entries, incomplete records, outdated content and items requiring cleanup or clarification.','Content integrity'],
+    ['Taxonomy alignment','Map source categories and metadata to the target structure, documenting inconsistencies and decisions.','Structure mapping'],
+    ['Import preparation','Prepare and check structured CSV materials and field values before import activities.','Data preparation'],
+    ['Post-import validation','Check asset integrity, field consistency and the completeness of migrated content against agreed requirements.','Validation']
+  ];
+  document.querySelectorAll('.pipeline-step').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('.pipeline-step').forEach(x=>x.setAttribute('aria-pressed','false'));btn.setAttribute('aria-pressed','true');
+    const d=pipelineData[Number(btn.dataset.stage)];document.getElementById('pipelineTitle').textContent=d[0];document.getElementById('pipelineText').textContent=d[1];document.getElementById('pipelineControl').textContent=d[2];
+  }));
+
+  const graphData={
+    preferred:['Preferred concept','Preferred term','The selected form used as the main entry in a controlled vocabulary, supporting consistent use across content and channels.'],
+    synonym:['Equivalence relation','Synonym','A variant or alternative expression linked to the preferred concept to support retrieval and consistent interpretation.'],
+    broader:['Hierarchical relation','Broader term','A more general concept that provides a wider category for organising related terms.'],
+    narrower:['Hierarchical relation','Narrower term','A more specific concept connected to a broader category, making the vocabulary easier to navigate.'],
+    related:['Associative relation','Related term','A concept connected by subject matter or use, even when it is neither synonymous nor hierarchically subordinate.']
+  };
+  function selectGraph(node){
+    document.querySelectorAll('.g-node').forEach(n=>{const active=n.dataset.node===node;n.classList.toggle('active',active);n.setAttribute('aria-pressed',String(active));});
+    const d=graphData[node];document.getElementById('graphRel').textContent=d[0];document.getElementById('graphTitle').textContent=d[1];document.getElementById('graphText').textContent=d[2];
+  }
+  document.querySelectorAll('.g-node').forEach(node=>{
+    node.addEventListener('click',()=>selectGraph(node.dataset.node));
+    node.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectGraph(node.dataset.node);}});
+  });
+
+  const taxonomyData=[
+    ['Omission','Medium','Content present in the source is missing or incompletely represented in the target output. A review record would capture source evidence, timecode, impact and the required correction.'],
+    ['Addition','Medium','The target contains information not supported by the source or project context. Review should identify the unsupported element and document its impact.'],
+    ['Accuracy','High','The target changes or misrepresents source meaning. Record the source segment, target segment, context and proposed correction.'],
+    ['Term','Medium','A term conflicts with the approved glossary, project reference or established usage. Record the preferred form and the relevant reference.'],
+    ['Timing','Medium','Subtitle in/out points do not adequately match the spoken content or relevant audiovisual cue. Record affected timecodes and required adjustment.'],
+    ['Line break','Low','A subtitle break or segmentation choice affects reading flow, syntactic grouping or compliance with project rules.'],
+    ['Grammar','Medium','Errors in grammatical structure, including subject–verb agreement, tense, syntax and sentence construction. Review should assess whether the target follows the linguistic conventions of the target language while preserving the source meaning.'],
+    ['In-cue','Medium',"The subtitle's start time is incorrectly set, causing it to appear too early or too late in relation to the corresponding dialogue or audiovisual event. Record the affected timecode and the required adjustment."],
+    ['Out-cue','Medium',"The subtitle's end time is incorrectly set, causing it to disappear before the dialogue is complete or remain on screen longer than appropriate. Record the affected timecode and the required adjustment."],
+    ['Speakers','Medium','Speaker identification or attribution is incorrect, inconsistent or missing. Review should verify speaker changes, attribution and speaker labels against the audio and project conventions.'],
+    ['Random/Hallucinations','High','The output contains fabricated, unrelated or unsupported content that cannot be traced to the source audio, on-screen information or project context. Document the invented content and its impact on meaning and accuracy.'],
+    ['Spelling','Low','Words are misspelled or contain typographical errors, including incorrect diacritics or letter sequences. Record the affected text and the correct spelling according to target-language conventions and approved references.'],
+    ['OST/On-screen text','Medium',"On-screen text is missing, inaccurately reproduced or incorrectly translated when it is within the project's scope. Review should compare visible text with the subtitle or translation output and document any discrepancy."],
+    ['Gender','Medium','Gender references, pronouns or grammatical agreement do not match the source context or the established identity of the speaker or person being referenced. Review should verify contextual accuracy and linguistic agreement.'],
+    ['Formality','Medium','The level of formality or register is inconsistent with the speaker, audience, context or project guidelines. Review should assess forms of address, pronoun choices and tone to maintain appropriate communication.'],
+    ['Names/Named Entities','Medium','Names of people, organisations, places, brands or other named entities are misspelled, mistranslated or inconsistently rendered. Verify approved spellings, established equivalents and project-specific naming conventions.'],
+    ['Sync/Synchronisation','High','Subtitle content is not properly synchronised with the corresponding audio or visual action, disrupting the relationship between what viewers hear, see and read. Review the sequence and document the necessary timing or alignment correction.'],
+    ['Format','Low','Formatting does not comply with project specifications or subtitling conventions. Issues may include line breaks, italics, speaker dashes, positioning, punctuation presentation or other required formatting elements.'],
+  ];
+  const taxButtons=document.querySelectorAll('.taxonomy-chip');
+  taxButtons.forEach(btn=>btn.addEventListener('click',()=>{
+    taxButtons.forEach(x=>x.setAttribute('aria-pressed','false'));btn.setAttribute('aria-pressed','true');
+    const i=Number(btn.dataset.tax);let d;
+    if(i<taxonomyData.length)d=taxonomyData[i];else d=['Structured category','Defined in project framework','This numbered tile represents one of the additional categories in the team-adopted 18-category taxonomy. Its exact label is intentionally omitted from this public demonstration.'];
+    document.getElementById('taxTitle').textContent=d[0];document.getElementById('taxSeverity').textContent='Illustrative · '+d[1];document.getElementById('taxText').textContent=d[2];
+  }));
+
+  const subtitleData=[
+    {time:'00:00:02.400 → 00:00:05.100',source:'The study includes a follow-up visit.',target:'O estudo inclui uma consulta de acompanhamento.'},
+    {time:'00:00:06.200 → 00:00:08.500',source:'Please contact the research team.',target:'Entre em contato com a equipe de pesquisa.'},
+    {time:'00:00:09.100 → 00:00:12.000',source:'Your participation is voluntary.',target:'Sua participação é voluntária.'}
+  ];
+  function selectSegment(index){
+    document.querySelectorAll('.timeline-segment').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+    const d=subtitleData[index];document.getElementById('segmentTime').textContent=d.time;document.getElementById('segmentNumber').textContent='SEGMENT '+String(index+1).padStart(2,'0')+' / 03';document.getElementById('segmentSource').textContent=d.source;document.getElementById('segmentTarget').textContent=d.target;document.getElementById('videoSubtitle').textContent=d.target;
+    const chars=d.target.length;const duration=Number(d.time.split(' → ')[1].split(':').pop())-Number(d.time.split(' → ')[0].split(':').pop());
+    const seconds=Math.max(1.5,duration);document.getElementById('cpl').textContent=String(Math.min(42,chars));document.getElementById('cps').textContent=(chars/seconds).toFixed(1);
+  }
+  document.querySelectorAll('.timeline-segment').forEach(b=>b.addEventListener('click',()=>selectSegment(Number(b.dataset.segment))));
+  selectSegment(0);
+})();
+</script>
+</body>
+</html>
